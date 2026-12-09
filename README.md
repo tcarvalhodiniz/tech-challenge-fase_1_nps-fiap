@@ -37,31 +37,30 @@ Arquivo: `data/raw/desafio_nps_fase_1.csv`
 
 ## 🛠️ Estrutura do Projeto
 
-tech-challenge/
+```
+tech-challenge-fase_1_nps-fiap/
 ├── data/
 │   ├── raw/                                  # Dados originais (CSV)
 │   └── processed/                            # Dados processados (não foi necessário fazer tratamento)
 ├── notebooks/
-│   ├── 01_Analises_Case.ipynb                # Entendimento do negócio e target
+│   └── 01_Analises_Case.ipynb                # Entendimento do negócio e target
 ├── reports/
 │   ├── Diagnostico_NPS_Apresentacao.pptx     # Apresentação executiva
-│   └── video_link.md                         # Apresentação executiva
+│   └── video_link.md                         # Link do vídeo executivo
 ├── src/
 │   ├── data_cleaning.py                      # Funções de limpeza
 │   └── visualization.py                      # Funções de visualização
 ├── .gitignore
 ├── README.md
 └── requirements.txt
-
-
-## Como Executar o Projeto
+```
 
 ## Como Reproduzir
 
 ### 1. Clone o repositório
 ```bash
-git clone git clone https://github.com/tcarvalhodiniz/tech-challenge-fase_1_nps-fiap.git
-cd tech-challenge
+git clone https://github.com/tcarvalhodiniz/tech-challenge-fase_1_nps-fiap.git
+cd tech-challenge-fase_1_nps-fiap
 ```
 
 ### 2. Crie e ative o ambiente virtual
@@ -118,5 +117,5 @@ O projeto segue o framework **CRISP-DM** (Cross-Industry Standard Process for Da
 
 ## 👤 Autor
 
-**Thiago Corrêa Carvalho Diniz** — RM [371212]  
+**Thiago Corrêa Carvalho Diniz**  
 Pós-Graduação AI Data Science — FIAP
