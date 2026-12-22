@@ -1,8 +1,8 @@
-# Tech Challenge - Fase 1: Case NPS
+# Diagnóstico de NPS em e-commerce
 > **Pós-Graduação em AI Scientist - FIAP**
 
 ## Visão Geral
-Este projeto faz parte do Tech Challenge da Fase 1 e tem como objetivo transformar dados operacionais em insights estratégicos. O foco principal é entender os impactos da satisfação do cliente (NPS) e propor soluções baseadas em dados para melhorar a experiência do consumidor.
+Este projeto tem como objetivo transformar dados operacionais em insights estratégicos. O foco principal é entender os impactos da satisfação do cliente (NPS) e propor soluções baseadas em dados para melhorar a experiência do consumidor.
 
 ## Entendimento do Negócio
 Hoje, o NPS é coletado apenas **após o encerramento da jornada de compra**. Quando a 
@@ -38,7 +38,7 @@ Arquivo: `data/raw/desafio_nps_fase_1.csv`
 ## 🛠️ Estrutura do Projeto
 
 ```
-tech-challenge-fase_1_nps-fiap/
+.
 ├── data/
 │   ├── raw/                                  # Dados originais (CSV)
 │   └── processed/                            # Dados processados (não foi necessário fazer tratamento)
